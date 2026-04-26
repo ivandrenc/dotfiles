@@ -1,0 +1,9 @@
+# Neovim plugin lock file (optional to commit — included here for reproducibility)
+# nvim/lazy-lock.json
+
+# OS
+.DS_Store
+*.bak
+
+# tmux plugins (managed by TPM)
+tmux/plugins/
